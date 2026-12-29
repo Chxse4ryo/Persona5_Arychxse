@@ -94,7 +94,7 @@ body[data-screen]:not([data-screen="home"]) #slash{
   margin-bottom:1.2vh;font-weight:700;text-shadow:2px 2px 0 var(--black);
 }
 #big-name{line-height:.92;margin-bottom:2.5vh;}
-#big-name .ransom{font-size:clamp(44px,8.5vw,124px);display:block;}
+#big-name .ransom{font-size:clamp(32px,min(8.5vw,8.5vh),124px);display:block;}
 #tagline{
   max-width:520px;font-size:clamp(15px,1.5vw,20px);line-height:1.45;
   background:var(--black);padding:12px 18px;transform:rotate(-1deg);
