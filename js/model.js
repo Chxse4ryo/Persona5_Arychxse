@@ -5,10 +5,10 @@
 
 const Model = {
 
-  githubUser: "Omicron69",
+  githubUser: "Chxse4ryo",
 
   // Where the contact form delivers (via formsubmit.co relay)
-  contactEmail: "mez.rahman777@gmail.com",
+  contactEmail: "Arychxse23@gmail.com",
 
   // App state (read/written by the Controller, displayed by the View)
   state: {
@@ -30,7 +30,7 @@ const Model = {
     {
       title: "Steam Review Sentiment with Transformers",
       tag: "NLP", color: "#e60012",
-      url: "https://github.com/Omicron69/Granular-Sentiment-Pipeline-Class-Weighted-Transformers-for-Steam-Reviews",
+      url: "https://github.com/chxse4ryo",
       cta: "View on GitHub →",
       img: "assets/projects/steam.png",
       desc: "Fine-tuned DistilBERT, BERTweet and RoBERTa to sort Steam reviews into a custom six-class sentiment taxonomy, with class weighting to handle the imbalance. RoBERTa came out on top at 88.2% F1.",
@@ -38,14 +38,14 @@ const Model = {
     {
       title: "DownloadGuard",
       tag: "Security", color: "#f1e05a",
-      url: "https://github.com/Omicron69/DownloadGuard", cta: "View on GitHub →",
+      url: "https://github.com/chxse4ryo", cta: "View on GitHub →",
       img: "assets/projects/downloadguard.png",
       desc: "A Chrome extension that protects everyday users in real time. It watches for malicious downloads, phishing emails, deceptive links and QR code scams, all layered into one Manifest V3 extension.",
     },
     {
       title: "Medical Image Classification",
       tag: "Deep Learning", color: "#3178c6",
-      url: "https://github.com/Omicron69/organsmnist-cnn-classification", cta: "View on GitHub →",
+      url: "https://github.com/chxse4ryo", cta: "View on GitHub →",
       img: "assets/projects/medcnn.png",
       desc: "Classifying organs in CT scans, from a baseline dense net to five custom CNNs to fine-tuned ResNet50 and EfficientNetB0, reaching 79% test accuracy on 25,000+ OrganSMNIST images.",
     },
@@ -63,22 +63,22 @@ const Model = {
   fallbackRepos: [
     {
       name: "crime-analysis-montgomery-county", language: "Jupyter Notebook", stargazers_count: 0,
-      html_url: "https://github.com/Omicron69/crime-analysis-montgomery-county",
+      html_url: "https://github.com/chxse4ryo",
       description: "Ten years of Montgomery County crime data, taken from a messy 90 MB government CSV to ten answered analytical questions, geospatial hotspot maps and a district safety ranking.",
     },
     {
       name: "asthma-worsening-prediction", language: "MATLAB", stargazers_count: 0,
-      html_url: "https://github.com/Omicron69/asthma-worsening-prediction",
+      html_url: "https://github.com/chxse4ryo",
       description: "Predicting worsening asthma symptoms from NHS primary-care data with SQL and MATLAB, following CRISP-DM. Compares four models on a heavily imbalanced clinical dataset.",
     },
     {
       name: "Chronic-Kideney-Disease-Analyzer", language: "PHP", stargazers_count: 0,
-      html_url: "https://github.com/Omicron69/Chronic-Kideney-Disease-Analyzer",
+      html_url: "https://github.com/chxse4ryo",
       description: "A healthcare tracking web app. I led the front-end and requirements analysis in a multidisciplinary team, and our solution improved patient diagnostics by 25%.",
     },
     {
       name: "MSc-Washington-Crime-Analysis-with-Pandas", language: "Jupyter Notebook", stargazers_count: 0,
-      html_url: "https://github.com/Omicron69/MSc-Washington-Crime-Analysis-with-Pandas",
+      html_url: "https://github.com/chxse4ryo",
       description: "Crime trend analysis of Washington D.C. public data. Reproducible Pandas notebooks with visual summaries written for people who do not code.",
     },
   ],
@@ -113,7 +113,7 @@ const Model = {
       ["Tableau · Power BI", 72], ["Bash · PowerShell", 75],
     ]},
     { group: "Spoken Languages", items: [
-      ["English · Bengali · Hindi · Urdu", 100], ["Japanese (JLPT N4)", 62], ["Mandarin", 30],
+      ["English · Indonesia", 100], ["Japanese (JLPT N4)", 62], ["Mandarin", 30],
     ]},
   ],
 
