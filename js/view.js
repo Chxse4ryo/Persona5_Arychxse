@@ -178,13 +178,13 @@ const View = {
   },
 
   /* ---------- Ambient: clock, parallax, animated cursor ---------- */
-  startClock() {
+    startClock() {
+    const city = Intl.DateTimeFormat().resolvedOptions().timeZone.split("/").pop().replace(/_/g, " ");
     setInterval(() => {
       this.els.clock.textContent =
-        new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + " · LDN";
+        new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + " · " + city;
     }, 1000);
   },
-
   startParallax() {
     if (this.reducedMotion) return;
     const stripes = document.getElementById("bg-stripes");
