@@ -5,10 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aryo Putra Dikiyanto · PORTFOLIO</title>
 <link rel="stylesheet" href="css/style.css">
-  <style>
-  #screen-home.active{justify-content:flex-start !important;padding-top:2vh;}
-  #big-name{margin-top:0;}
-  #big-name .ransom{font-size:clamp(28px,min(7vw,7vh),90px) !important;}
+ <style>
+  #screen-home.active{justify-content:safe center !important;}
+  @media (max-height:750px){
+    #intro-eyebrow{display:none;}
+    #big-name{margin-bottom:1.5vh;}
+    #big-name .ransom{font-size:7vh !important;}
+    #tagline{max-width:620px;font-size:13px;line-height:1.35;padding:8px 14px;}
+    #menu{margin-top:2vh;gap:0;}
+    .menu-item .ransom{font-size:4.8vh;}
+  }
 </style>
 </head>
 <body data-screen="home">
