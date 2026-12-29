@@ -527,6 +527,3 @@ body.has-art-home #big-name .ch:not(.box):not(.boxw){
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important;}
 }
-#screen-home.active{justify-content:flex-start !important;padding-top:3vh;}
-#big-name{margin-top:0;}
-#big-name .ransom{font-size:clamp(30px,7vh,100px) !important;}
